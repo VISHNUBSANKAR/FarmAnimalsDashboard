@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Goat Dashboard</title>
+<style>
+  body {
+    font-family: "Comic Sans MS", sans-serif;
+    background-color: #e0f7fa;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+
+  header {
+    background-color: #4caf50;
+    padding: 20px;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+  }
+
+  .container {
+    margin: 30px auto;
+    width: 90%;
+    max-width: 800px;
+  }
+
+  .section {
+    background-color: #b2dfdb;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  }
+
+  h2 {
+    color: #388e3c;
+  }
+
+  .fun-facts {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+
+  .card {
+    background-color: #fff;
+    width: 150px;
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+  }
+
+  .card:hover {
+    transform: scale(1.05);
+    background-color: #e0f2f1;
+  }
+
+  .sound-btn {
+    background-color: #388e3c;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  .sound-btn:hover {
+    background-color: #66bb6a;
+  }
+
+  footer {
+    background-color: #4caf50;
+    padding: 15px;
+    margin-top: 20px;
+    color: white;
+    font-size: 14px;
+  }
+
+  /* Scrolling goats */
+  marquee {
+    margin-top: 10px;
+  }
+
+  .scrolling-goat {
+    width: 120px;
+  }
+</style>
+</head>
+<body>
+
+<header>🐐 Welcome to Goat World! 🐐</header>
+
+<!-- 🐐 Two scrolling goats going opposite directions -->
+<marquee behavior="alternate" scrollamount="10" direction="right">
+  <img src="Goat.jpg" alt="Goat walking right" class="scrolling-goat">
+</marquee>
+
+<marquee behavior="alternate" scrollamount="8" direction="left">
+  <img src="Goat.jpg" alt="Goat walking left" class="scrolling-goat">
+</marquee>
+
+<div class="container">
+  <div class="section">
+    <h2>Fun Facts About Goats 🐐</h2>
+    <div class="fun-facts">
+      <div class="card">Goats love climbing 🧗‍♂️</div>
+      <div class="card">They have rectangular pupils 👀</div>
+      <div class="card">Goats are very curious 🧐</div>
+      <div class="card">They are social animals 🐾</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Goat Sounds</h2>
+    <button class="sound-btn" onclick="alert('Baa Baa!')">Play Sound 🐐</button>
+  </div>
+</div>
+
+<footer>© 2025 Goat World by Sidhant Vishnu</footer>
+
+</body>
+</html>

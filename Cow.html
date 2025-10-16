@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Cow Dashboard</title>
+<style>
+  body {
+    font-family: "Comic Sans MS", sans-serif;
+    background-color: #fff8e1;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+
+  header {
+    background-color: #ff9800;
+    padding: 20px;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+  }
+
+  .container {
+    margin: 30px auto;
+    width: 90%;
+    max-width: 800px;
+  }
+
+  .section {
+    background-color: #ffe0b2;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  }
+
+  h2 {
+    color: #ef6c00;
+  }
+
+  .fun-facts {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+
+  .card {
+    background-color: #fff;
+    width: 150px;
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+  }
+
+  .card:hover {
+    transform: scale(1.05);
+    background-color: #ffe6cc;
+  }
+
+  .sound-btn {
+    background-color: #ef6c00;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  .sound-btn:hover {
+    background-color: #ffb74d;
+  }
+
+  footer {
+    background-color: #ff9800;
+    padding: 15px;
+    margin-top: 20px;
+    color: white;
+    font-size: 14px;
+  }
+
+  /* Scrolling cows */
+  marquee {
+    margin-top: 10px;
+  }
+
+  .scrolling-cow {
+    width: 120px;
+  }
+</style>
+</head>
+<body>
+
+<header>🐄 Welcome to Cow World! 🐄</header>
+
+<!-- 🐄 Two scrolling cows going opposite directions -->
+<marquee behavior="alternate" scrollamount="10" direction="right">
+  <img src="Cow.jpeg" alt="Cow walking right" class="scrolling-cow">
+</marquee>
+
+<marquee behavior="alternate" scrollamount="8" direction="left">
+  <img src="Cow.jpeg" alt="Cow walking left" class="scrolling-cow">
+</marquee>
+
+<div class="container">
+  <div class="section">
+    <h2>Fun Facts About Cows 🐄</h2>
+    <div class="fun-facts">
+      <div class="card">Cows have a great memory 🧠</div>
+      <div class="card">They can sleep standing up 💤</div>
+      <div class="card">Cows communicate with moos 🐮</div>
+      <div class="card">They are very social animals 🐾</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Cow Sounds</h2>
+    <button class="sound-btn" onclick="alert('Moo Moo!')">Play Sound 🐄</button>
+  </div>
+</div>
+
+<footer>© 2025 Cow World by Sidhant Vishnu</footer>
+
+</body>
+</html>

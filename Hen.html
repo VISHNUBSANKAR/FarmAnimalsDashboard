@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Hen Dashboard</title>
+<style>
+  body {
+    font-family: "Comic Sans MS", sans-serif;
+    background-color: #fffbe0;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+
+  header {
+    background-color: #f4c542;
+    padding: 20px;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+  }
+
+  .container {
+    margin: 30px auto;
+    width: 90%;
+    max-width: 800px;
+  }
+
+  .section {
+    background-color: #fff2cc;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  }
+
+  h2 {
+    color: #f5a623;
+  }
+
+  .fun-facts {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+
+  .card {
+    background-color: #fff;
+    width: 150px;
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+  }
+
+  .card:hover {
+    transform: scale(1.05);
+    background-color: #fff7e0;
+  }
+
+  .sound-btn {
+    background-color: #f5a623;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  .sound-btn:hover {
+    background-color: #f7b94d;
+  }
+
+  footer {
+    background-color: #f4c542;
+    padding: 15px;
+    margin-top: 20px;
+    color: white;
+    font-size: 14px;
+  }
+
+  /* Scrolling hens */
+  marquee {
+    margin-top: 10px;
+  }
+
+  .scrolling-hen {
+    width: 120px;
+  }
+</style>
+</head>
+<body>
+
+<header>🐔 Welcome to Hen World! 🐔</header>
+
+<!-- 🐔 Two scrolling hens going opposite directions -->
+<marquee behavior="alternate" scrollamount="10" direction="right">
+  <img src="Hen.jpeg" alt="Hen walking right" class="scrolling-hen">
+</marquee>
+
+<marquee behavior="alternate" scrollamount="8" direction="left">
+  <img src="Hen.jpeg" alt="Hen walking left" class="scrolling-hen">
+</marquee>
+
+<div class="container">
+  <div class="section">
+    <h2>Fun Facts About Hens 🐔</h2>
+    <div class="fun-facts">
+      <div class="card">Hens lay eggs 🥚</div>
+      <div class="card">They have excellent vision 👀</div>
+      <div class="card">Hens can recognize faces 🙂</div>
+      <div class="card">They are social birds 🐤</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Hen Sounds</h2>
+    <button class="sound-btn" onclick="alert('Cluck Cluck!')">Play Sound 🐔</button>
+  </div>
+</div>
+
+<footer>© 2025 Hen World by Sidhant Vishnu</footer>
+
+</body>
+</html>
